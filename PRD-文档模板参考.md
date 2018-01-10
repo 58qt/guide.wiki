@@ -41,10 +41,10 @@ _二级标题：解决什么问题，带来什么，提升什么数据到xx_
 ### 逻辑说明 
 
 ### 数据字段说明（表格）
-First Header  | Second Header | 是多少 |
+字段名称  | 数值表达 | 解释 |
 :-----------: | :-----------: |:-----:|
-Content Cell  | Content Cell  |是的是的|
-Content Cell  | Content Cell  |是对的  |
+id  | 12345  |付新宇的bug序号|
+ nickname | 小米小米  |付新宇bug |
 
 
 ### 业务流程图
